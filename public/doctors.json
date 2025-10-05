@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "Name": "Dr. Arman Rahman",
+    "Education": "MBBS, MD (Internal Medicine)",
+    "Speciality": "Internal Medicine",
+    "Experience": 12,
+    "Registration_Number": "REG-BD-1001",
+    "Doctor_image": "https://i.ibb.co.com/gbZWd7bM/14.jpg",
+    "available": "available",
+    "availableDays": ["Monday", "Wednesday", "Friday", "Sunday"]
+  },
+  {
+    "id": 2,
+    "Name": "Dr. Nadia Karim",
+    "Education": "MBBS, FCPS (Paediatrics)",
+    "Speciality": "Pediatrics",
+    "Experience": 8,
+    "Registration_Number": "REG-BD-1002",
+    "Doctor_image": "https://i.ibb.co.com/3ydYM6LJ/15.jpg",
+    "available": "not available",
+    "availableDays": ["Tuesday", "Thursday", "Sunday"]
+  },
+  {
+    "id": 3,
+    "Name": "Dr. Sohail Ahmed",
+    "Education": "MBBS, MS (General Surgery)",
+    "Speciality": "General Surgery",
+    "Experience": 15,
+    "Registration_Number": "REG-BD-1003",
+    "Doctor_image": "https://i.ibb.co.com/SXz9P9JP/16.jpg",
+    "available": "available",
+    "availableDays": ["Monday", "Tuesday", "Friday"]
+  },
+  {
+    "id": 4,
+    "Name": "Dr. Leena Sultana",
+    "Education": "MBBS, DGO",
+    "Speciality": "Obstetrics & Gynecology",
+    "Experience": 10,
+    "Registration_Number": "REG-BD-1004",
+    "Doctor_image": "https://i.ibb.co.com/60h4p3MZ/17.jpg",
+    "available": "not available",
+    "availableDays": ["Wednesday", "Thursday"]
+  },
+  {
+    "id": 5,
+    "Name": "Dr. Mahfuz Islam",
+    "Education": "MBBS, MD (Cardiology)",
+    "Speciality": "Cardiology",
+    "Experience": 18,
+    "Registration_Number": "REG-BD-1005",
+    "Doctor_image": "https://i.ibb.co.com/C5BMymNF/18.jpg",
+    "available": "available",
+    "availableDays": ["Monday", "Thursday", "Saturday", "Sunday"]
+  },
+  {
+    "id": 6,
+    "Name": "Dr. Priti Das",
+    "Education": "MBBS, MD (Endocrinology)",
+    "Speciality": "Endocrinology",
+    "Experience": 9,
+    "Registration_Number": "REG-BD-1006",
+    "Doctor_image": "https://i.ibb.co.com/G3FX973Y/19.jpg",
+    "available": "not available",
+    "availableDays": ["Tuesday", "Friday"]
+  },
+  {
+    "id": 7,
+    "Name": "Dr. Kamrul Hasan",
+    "Education": "MBBS, DCP",
+    "Speciality": "Pathology",
+    "Experience": 11,
+    "Registration_Number": "REG-BD-1007",
+    "Doctor_image": "https://i.ibb.co.com/KS5fzWv/20.jpg",
+    "available": "available",
+    "availableDays": ["Thursday", "Friday"]
+  },
+  {
+    "id": 8,
+    "Name": "Dr. Rina Begum",
+    "Education": "MBBS, FCPS (Neurology)",
+    "Speciality": "Neurology",
+    "Experience": 14,
+    "Registration_Number": "REG-BD-1008",
+    "Doctor_image": "https://i.ibb.co.com/mr46brD6/21.jpg",
+    "available": "not available",
+    "availableDays": ["Monday", "Thursday", "Sunday"]
+  },
+  {
+    "id": 9,
+    "Name": "Dr. Tanvir Chowdhury",
+    "Education": "MBBS, MS (Orthopedics)",
+    "Speciality": "Orthopedics",
+    "Experience": 13,
+    "Registration_Number": "REG-BD-1009",
+    "Doctor_image": "https://i.ibb.co.com/xKpfvqx8/22.jpg",
+    "available": "available",
+    "availableDays": ["Wednesday", "Friday", "Saturday"]
+  },
+  {
+    "id": 10,
+    "Name": "Dr. Sabrina Noor",
+    "Education": "MBBS, DCH",
+    "Speciality": "Pediatrics",
+    "Experience": 7,
+    "Registration_Number": "REG-BD-1010",
+    "Doctor_image": "https://i.ibb.co.com/Qv7cQkHt/24.jpg",
+    "available": "not available",
+    "availableDays": ["Tuesday", "Thursday", "Saturday", "Sunday"]
+  },
+  {
+    "id": 11,
+    "Name": "Dr. Faisal Iqbal",
+    "Education": "MBBS, MD (Pulmonology)",
+    "Speciality": "Pulmonology",
+    "Experience": 16,
+    "Registration_Number": "REG-BD-1011",
+    "Doctor_image": "https://i.ibb.co.com/gLKjgdKW/dalton-ngangi-ZCztnd-OWdjs-unsplash.jpg",
+    "available": "available",
+    "availableDays": ["Tuesday", "Thursday"]
+  },
+  {
+    "id": 12,
+    "Name": "Dr. Meher Afroza",
+    "Education": "MBBS, MS (ENT)",
+    "Speciality": "Otolaryngology (ENT)",
+    "Experience": 12,
+    "Registration_Number": "REG-BD-1012",
+    "Doctor_image": "https://i.ibb.co.com/1YD1xCjd/eben-kassaye-Z7-TAIOQgj-WA-unsplash.jpg",
+    "available": "not available",
+    "availableDays": ["Tuesday", "Thursday", "Sunday"]
+  },
+  {
+    "id": 13,
+    "Name": "Dr. Zaid Khan",
+    "Education": "MBBS, FCPS (Urology)",
+    "Speciality": "Urology",
+    "Experience": 9,
+    "Registration_Number": "REG-BD-1013",
+    "Doctor_image": "https://i.ibb.co.com/m5CzPZyf/nurse-2019420-1280.jpg",
+    "available": "available",
+    "availableDays": ["Tuesday", "Thursday", "Sunday"]
+  },
+  {
+    "id": 14,
+    "Name": "Dr. Anika Chowdhury",
+    "Education": "MBBS, MD (Dermatology)",
+    "Speciality": "Dermatology",
+    "Experience": 6,
+    "Registration_Number": "REG-BD-1014",
+    "Doctor_image": "https://i.ibb.co.com/Jj7JTBcd/11.jpg",
+    "available": "not available",
+    "availableDays": ["Tuesday", "Thursday", "Saturday"]
+  },
+  {
+    "id": 15,
+    "Name": "Dr. Rafiq Ahmed",
+    "Education": "MBBS, D.Ortho",
+    "Speciality": "Rehabilitation Medicine",
+    "Experience": 20,
+    "Registration_Number": "REG-BD-1015",
+    "Doctor_image": "https://i.ibb.co.com/KcNkzBrp/12.jpg",
+    "available": "available",
+    "availableDays": ["Tuesday", "Thursday", "Saturday", "Sunday"]
+  },
+  {
+    "id": 16,
+    "Name": "Dr. Niloy Roy",
+    "Education": "MBBS, MD (Radiology)",
+    "Speciality": "Radiology",
+    "Experience": 10,
+    "Registration_Number": "REG-BD-1016",
+    "Doctor_image": "https://i.ibb.co.com/HL8trHZK/13.jpg",
+    "available": "not available",
+    "availableDays": ["Wednesday", "Thursday"]
+  },
+  {
+    "id": 17,
+    "Name": "Dr. Tamanna Yasmin",
+    "Education": "MBBS, FCPS (Ophthalmology)",
+    "Speciality": "Ophthalmology",
+    "Experience": 8,
+    "Registration_Number": "REG-BD-1017",
+    "Doctor_image": "https://i.ibb.co.com/x8P8bm1K/doctor-2337835-1280.jpg",
+    "available": "available",
+    "availableDays": ["Tuesday", "Thursday", "Saturday", "Sunday"]
+  },
+  {
+    "id": 18,
+    "Name": "Dr. Hossain Elahi",
+    "Education": "MBBS, MD (Oncology)",
+    "Speciality": "Medical Oncology",
+    "Experience": 17,
+    "Registration_Number": "REG-BD-1018",
+    "Doctor_image": "https://i.ibb.co.com/xKz8trYw/woman-doctor-5321351-1280.jpg",
+    "available": "not available",
+    "availableDays": ["Monday", "Wednesday", "Sunday"]
+  }
+]
